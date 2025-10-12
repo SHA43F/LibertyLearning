@@ -97,22 +97,6 @@ function ProgramsPreview() {
             colorVariant="teal"
           />
           <ProgramCard
-            title="Kids: Math Tricks"
-            description="Fun techniques to solve problems faster and smarter."
-            imageSrc="/programs/math-tricks.jpg"
-            imageAlt="Math tricks concept"
-            showCta={false}
-            colorVariant="amber"
-          />
-          <ProgramCard
-            title="Kids: Drawing"
-            description="Boost creativity through structured drawing lessons."
-            imageSrc="/programs/drawing.jpg"
-            imageAlt="Drawing with colored pencils"
-            showCta={false}
-            colorVariant="emerald"
-          />
-          <ProgramCard
             title="Elders: Spoken English"
             description="Simple, supportive lessons for everyday conversations."
             imageSrc="/programs/spoken-elders.jpg"
