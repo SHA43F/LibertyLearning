@@ -44,7 +44,7 @@ function Hero() {
 
           <div className="relative h-64 w-full overflow-hidden rounded-2xl md:h-[360px]">
             <Image
-              src="/images/hero-students.jpg"
+              src="/images/Home_Page_Image.jpg"
               alt="Students learning online with a tutor"
               fill
               sizes="(min-width: 768px) 50vw, 100vw"
