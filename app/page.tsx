@@ -105,12 +105,12 @@ function ProgramsPreview() {
             colorVariant="blue"
           />
           <ProgramCard
-            title="Elders: Reading & Writing"
-            description="Build essential reading and writing skills at a comfortable pace."
-            imageSrc="/programs/reading-writing.jpg"
-            imageAlt="Adult reading and writing"
+            title="Confidence in Daily Communication"
+            description="Practical skills to handle common real-world interactions."
+            imageSrc="/programs/confidence.jpg"
+            imageAlt="Confident adult communicating"
             showCta={false}
-            colorVariant="teal"
+            colorVariant="amber"
           />
         </div>
       </div>
